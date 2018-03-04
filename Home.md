@@ -8,7 +8,6 @@ The following is a log of the status for files being worked on.
 
 # PDF Files Ready to ETL
 
-* arisebank_comp-pr2018-8.pdf
 * coinbase_2016-12-13-DE-1-CLASS-ACTION-COMPLAINT.pdf
 * cryptsy_2017-1-9-DE-94-SECOND-AMENDED-CLASS-ACTION-COMPLAINT.pdf
 * gigawatt_2017_12_28 - Stormsmedia, LLC v_ GigaWatt, Inc.pdf
