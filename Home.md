@@ -15,7 +15,7 @@ The following is a log of the status for files being worked on.
 * munchee_33-10445.pdf
 * plexcoin_comp-pr2017-219.pdf [now has Markdown Version]
 * recoin_comp-pr2017-185.pdf
-* tezos_complainttezos-171201043254.pdf
+* tezos_complainttezos-171201043254.pdf (this file has line numbers.  See Issue [#2](https://github.com/notun/sanctioned/issues/2)
 * the_DAO_34-81207.pdf
 
 # PDF Image Files
