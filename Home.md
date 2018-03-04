@@ -1,5 +1,11 @@
 Welcome to the sanctioned wiki!
 
+The following is a log of the status for files being worked on.
+
+# Markdown Versions:
+
+* plexcoin_comp-pr2017-219.md
+
 # PDF Files Ready to ETL
 
 * arisebank_comp-pr2018-8.pdf
@@ -8,6 +14,7 @@ Welcome to the sanctioned wiki!
 * gigawatt_2017_12_28 - Stormsmedia, LLC v_ GigaWatt, Inc.pdf
 * kraken_2017-12-11-AMENDED-STATEMENT-OF-CLAIM_Redacted-1.pdf
 * munchee_33-10445.pdf
+* plexcoin_comp-pr2017-219.pdf [now has Markdown Version]
 * recoin_comp-pr2017-185.pdf
 * tezos_complainttezos-171201043254.pdf
 * the_DAO_34-81207.pdf
@@ -20,5 +27,5 @@ Some files appear to be images so we'll need to find other sources for them.  Th
 * bitconnect_2018-1-24-DE-1-CLASS-ACTION-COMPLAINT.pdf
 * monkey_capital_2017-12-19-DE-1-CLASS-ACTION-COMPLAINT.pdf 
 * tezos_2017-11-13-DE-1-CLASS-ACTION-COMPLAINT.pdf
-* plexcoin_comp-pr2017-219.pdf
+* arisebank_comp-pr2018-8.pdf
 
