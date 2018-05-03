@@ -1,5 +1,4 @@
-not_un:
-How to use the Sanctioned.io proof of concept:
+## How to use the Sanctioned.io proof of concept:
 
 1) Join [t.me/sanctionedio](t.me/sanctionedio)
 
