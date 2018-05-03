@@ -1,0 +1,1 @@
+No practicing attorneys have reviewed the template or Sanctioned.io IFTTT data feed
