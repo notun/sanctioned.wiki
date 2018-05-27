@@ -14,4 +14,8 @@
 
 7) Moderator periodically notifies participating lawyers of new matters that are ready for review or potential action and/or lawyers explore existing matters to see if any catch their attention
 
+## Swimlane System Diagram
+
 ![sanctioned-swim-lane-1 0](https://github.com/notun/sanctioned/raw/master/sanctioned-swim-lane-1.0.png)
+
+* Direct link to diagram: [https://github.com/notun/sanctioned/raw/master/sanctioned-swim-lane-1.0.png](https://github.com/notun/sanctioned/raw/master/sanctioned-swim-lane-1.0.png)
