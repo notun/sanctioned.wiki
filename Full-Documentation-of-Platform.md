@@ -14,4 +14,4 @@
 
 7) Moderator periodically notifies participating lawyers of new matters that are ready for review or potential action and/or lawyers explore existing matters to see if any catch their attention
 
-![sanctioned-swim-lane-1 0](https://user-images.githubusercontent.com/31453688/40581756-fe778d38-6114-11e8-800d-9ae91df08860.png)
+![sanctioned-swim-lane-1 0](https://github.com/notun/sanctioned/raw/master/sanctioned-swim-lane-1.0.png)
