@@ -13,3 +13,5 @@
 6) When sufficient information on a given matter is collected Moderator fills out a template for ease of review by lawyers
 
 7) Moderator periodically notifies participating lawyers of new matters that are ready for review or potential action and/or lawyers explore existing matters to see if any catch their attention
+
+![sanctioned-swim-lane-1 0](https://user-images.githubusercontent.com/31453688/40581756-fe778d38-6114-11e8-800d-9ae91df08860.png)
