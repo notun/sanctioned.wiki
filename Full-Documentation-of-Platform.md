@@ -10,6 +10,8 @@
 
 5) Moderator clusters logged posts into specific ICOs or other specific matters 
 
+* Note: The posts in Sanctioned channel (the channel that currently collect forwarded messages) currently do not link back to the original post that was forwarded from elsewhere on Telegram.  The moderator should do a little curation at this point for important posts to search for and add links to the original post. The moderator should screenshot the original post and add that in addition to or instead of the direct link if the original post does not have direct links enabled,
+
 6) When sufficient information on a given matter is collected Moderator fills out a template for ease of review by lawyers
 
 7) Moderator periodically notifies participating lawyers of new matters that are ready for review or potential action and/or lawyers explore existing matters to see if any catch their attention
